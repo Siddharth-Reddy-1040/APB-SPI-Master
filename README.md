@@ -19,13 +19,27 @@ The design consists of the following modules:
 ## Features
 
 - AMBA APB interface for register access and control.
-- SPI Master functionality.
+- SPI Master operation.
 - Configurable clock polarity (CPOL).
 - Configurable clock phase (CPHA).
 - Configurable SPI baud rate.
 - Serial data transmission through MOSI.
 - Serial data reception through MISO.
 - Slave selection control.
+
+## Verification
+
+Individual module testbenches have been developed and simulated successfully.
+
+| Module | Verification Status |
+|---|---|
+| APB Interface | Passed |
+| Slave Select | Passed |
+| Baud Rate Generator | Passed |
+| Shift Register | Passed |
+| Top Module | Testbench pending |
+
+The individual RTL blocks have been verified independently using their respective testbenches. Top-level integration verification is currently in progress.
 
 ## Tools and Technologies
 
@@ -45,16 +59,26 @@ APB-SPI-Master/
 │   ├── shift_register.v
 │   └── top_module.v
 │
+├── tb/
+│   ├── tb_APB_interface.v
+│   ├── tb_slave_select.v
+│   ├── tb_buad_rate_generator.v
+│   └── tb_shift_register.v
+│
 └── README.md
 ```
 
 ## Project Status
 
-RTL design and module integration are in progress. Testbench development and verification will be added in future updates.
+Individual RTL modules have been implemented and successfully verified through simulation. Top-level testbench development and full-system verification are pending.
 
-## Future Updates
+## Future Work
 
-- Add individual module testbenches.
-- Add top-level testbench.
-- Verify APB transactions and SPI data transfers.
-- Include simulation waveforms and verification results.
+- Develop and complete the top-level testbench.
+- Verify complete APB-to-SPI data transmission and reception.
+- Perform end-to-end integration testing.
+- Document simulation waveforms and results.
+
+## Author
+
+Siddharth
