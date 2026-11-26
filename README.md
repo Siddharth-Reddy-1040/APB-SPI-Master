@@ -14,22 +14,22 @@ The design consists of the following modules:
 2. **Slave Select** – Generates the slave select signal to select the SPI slave device during data transfer.
 3. **Baud Rate Generator** – Generates the SPI clock (SCLK) and timing control signals based on the configured baud rate, clock polarity, and clock phase.
 4. **Shift Register** – Performs parallel-to-serial data transmission through MOSI and serial-to-parallel data reception through MISO.
-5. **Top Module** – Integrates all the individual modules to form the complete APB-based SPI Master Controller.
+5. **Top Module** – Integrates all individual modules to form the complete APB-based SPI Master Controller.
 
 ## Features
 
 - AMBA APB interface for register access and control.
-- SPI Master operation.
+- SPI Master functionality.
 - Configurable clock polarity (CPOL).
 - Configurable clock phase (CPHA).
-- Configurable SPI baud rate.
+- Configurable baud rate.
 - Serial data transmission through MOSI.
 - Serial data reception through MISO.
 - Slave selection control.
 
 ## Verification
 
-Individual module testbenches have been developed and simulated successfully.
+The design has been verified using individual module testbenches and a top-level testbench.
 
 | Module | Verification Status |
 |---|---|
@@ -37,15 +37,17 @@ Individual module testbenches have been developed and simulated successfully.
 | Slave Select | Passed |
 | Baud Rate Generator | Passed |
 | Shift Register | Passed |
-| Top Module | Testbench pending |
+| Top Module | Passed |
 
-The individual RTL blocks have been verified independently using their respective testbenches. Top-level integration verification is currently in progress.
+- Individual RTL modules were tested independently.
+- The top-level testbench was used to verify module integration.
+- All developed testbenches are simulated successfully in ModelSim/QuestaSim.
 
 ## Tools and Technologies
 
-- **HDL:** Verilog
-- **Simulation:** ModelSim / QuestaSim
-- **Version Control:** Git and GitHub
+- Verilog HDL
+- ModelSim / QuestaSim
+- Git & GitHub
 
 ## Project Structure
 
@@ -63,21 +65,22 @@ APB-SPI-Master/
 │   ├── tb_APB_interface.v
 │   ├── tb_slave_select.v
 │   ├── tb_buad_rate_generator.v
-│   └── tb_shift_register.v
+│   ├── tb_shift_register.v
+│   └── tb_top_module.v
 │
 └── README.md
 ```
 
 ## Project Status
 
-Individual RTL modules have been implemented and successfully verified through simulation. Top-level testbench development and full-system verification are pending.
+RTL implementation, individual module verification, and top-level integration testing have been completed successfully.
 
-## Future Work
+## Future Improvements
 
-- Develop and complete the top-level testbench.
-- Verify complete APB-to-SPI data transmission and reception.
-- Perform end-to-end integration testing.
-- Document simulation waveforms and results.
+- Expand test coverage with additional SPI configurations and corner cases.
+- Test different baud rate settings.
+- Verify different SPI modes (Mode 0, 1, 2, and 3).
+- Improve verification with assertions and more comprehensive test scenarios.
 
 ## Author
 
