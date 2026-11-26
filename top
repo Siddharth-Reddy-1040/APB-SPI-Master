@@ -1,0 +1,137 @@
+onerror {resume}
+quietly WaveActivateNextPane {} 0
+add wave -noupdate -expand -group tb /tb_top_module/pclk
+add wave -noupdate -expand -group tb /tb_top_module/preset
+add wave -noupdate -expand -group tb /tb_top_module/pwrite_i
+add wave -noupdate -expand -group tb /tb_top_module/psel_i
+add wave -noupdate -expand -group tb /tb_top_module/penable_i
+add wave -noupdate -expand -group tb /tb_top_module/miso_i
+add wave -noupdate -expand -group tb /tb_top_module/paddr_i
+add wave -noupdate -expand -group tb /tb_top_module/pwdata_i
+add wave -noupdate -expand -group tb /tb_top_module/ss_o
+add wave -noupdate -expand -group tb /tb_top_module/sclk_o
+add wave -noupdate -expand -group tb /tb_top_module/spi_interrupt_req_o
+add wave -noupdate -expand -group tb /tb_top_module/mosi_o
+add wave -noupdate -expand -group tb /tb_top_module/pready_o
+add wave -noupdate -expand -group tb /tb_top_module/pslverr_o
+add wave -noupdate -expand -group tb /tb_top_module/prdata_o
+add wave -noupdate -expand -group tb /tb_top_module/k
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/pclk
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/preset
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/pwrite_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/psel_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/penable_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/ss_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/recieve_data
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/tip_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/miso_data_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/paddr_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/pwdata_i
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/mstr_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/cpol_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/cphase_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/lsbfe_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spiswai_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/pready_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/pslverr_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/send_data_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spi_interrupt_req_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/prdata_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/mosi_data_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/sppr_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spr_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spi_mode_o
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/cr1
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/cr2
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/br
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/dr
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/sr
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/write_en
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/read_en
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/crmask
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/brmask
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/stage_present_state
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/mode_present_state
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/stage_next_state
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/mode_next_state
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/ss_oe
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spe
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/sptie
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spie
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/modfen
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/sptef
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/spif
+add wave -noupdate -expand -group ASI /tb_top_module/uut/uut1/modf
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/pclk
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/preset
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/mstr
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/spiswai
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/send_data
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/spi_mode
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/buad_rate_divisor
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/recieve_data
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/ss
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/tip
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/rcv
+add wave -noupdate -expand -group ss /tb_top_module/uut/uut2/target
+add wave -noupdate -expand -group ss -radix unsigned /tb_top_module/uut/uut2/count
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/pclk
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/preset_n
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/ss
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/send_data
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/lsbfe
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/cphase
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/cpol
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/miso_recieve
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/miso_recieve_neg
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/mosi_send
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut3/sclk_o
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/miso
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/mosi_send_neg
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/mosi
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/recieve_data
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/data_mosi
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/data_miso_out
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/sr
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/temp
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/count
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/count1
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/count2
+add wave -noupdate -expand -group sr /tb_top_module/uut/uut4/count3
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/pclk
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/preset_n
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/cpol_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/cphase_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/ss_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/spiswai_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/spi_mode
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/sppr_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/spr_i
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/sclk_o
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/miso_recieve
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/miso_recieve_neg
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/mosi_send
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/mosi_send_neg
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/buad_rate_divisor
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/count
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/x
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/y
+add wave -noupdate -expand -group br /tb_top_module/uut/uut3/pr_sclk
+TreeUpdate [SetDefaultTree]
+WaveRestoreCursors {{Cursor 1} {294 ps} 0}
+quietly wave cursor active 1
+configure wave -namecolwidth 344
+configure wave -valuecolwidth 100
+configure wave -justifyvalue left
+configure wave -signalnamewidth 0
+configure wave -snapdistance 10
+configure wave -datasetprefix 0
+configure wave -rowmargin 4
+configure wave -childrowmargin 2
+configure wave -gridoffset 0
+configure wave -gridperiod 1
+configure wave -griddelta 40
+configure wave -timeline 0
+configure wave -timelineunits ps
+update
+WaveRestoreZoom {165 ps} {465 ps}

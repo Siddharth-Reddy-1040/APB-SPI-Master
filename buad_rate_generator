@@ -1,0 +1,35 @@
+onerror {resume}
+quietly WaveActivateNextPane {} 0
+add wave -noupdate /tb_buad_rate_generator/pclk
+add wave -noupdate /tb_buad_rate_generator/sclk_o
+add wave -noupdate /tb_buad_rate_generator/preset_n
+add wave -noupdate /tb_buad_rate_generator/cpol_i
+add wave -noupdate /tb_buad_rate_generator/cphase_i
+add wave -noupdate /tb_buad_rate_generator/ss_i
+add wave -noupdate /tb_buad_rate_generator/spiswai_i
+add wave -noupdate /tb_buad_rate_generator/spi_mode
+add wave -noupdate /tb_buad_rate_generator/sppr_i
+add wave -noupdate /tb_buad_rate_generator/spr_i
+add wave -noupdate /tb_buad_rate_generator/miso_recieve
+add wave -noupdate /tb_buad_rate_generator/miso_recieve_neg
+add wave -noupdate /tb_buad_rate_generator/mosi_send
+add wave -noupdate /tb_buad_rate_generator/mosi_send_neg
+add wave -noupdate /tb_buad_rate_generator/buad_rate_divisor
+TreeUpdate [SetDefaultTree]
+WaveRestoreCursors {{Cursor 1} {96 ps} 0}
+quietly wave cursor active 1
+configure wave -namecolwidth 249
+configure wave -valuecolwidth 100
+configure wave -justifyvalue left
+configure wave -signalnamewidth 0
+configure wave -snapdistance 10
+configure wave -datasetprefix 0
+configure wave -rowmargin 4
+configure wave -childrowmargin 2
+configure wave -gridoffset 0
+configure wave -gridperiod 1
+configure wave -griddelta 40
+configure wave -timeline 0
+configure wave -timelineunits ps
+update
+WaveRestoreZoom {0 ps} {113 ps}
